@@ -144,12 +144,11 @@ taskflow-pro/
 
 Requirements:
 
-- Parent POM uses `<packaging>pom</packaging>` and declares all three as `<modules>`
-- Parent POM manages dependency versions via `<dependencyManagement>` — child POMs must not hardcode versions
-- `taskflow-domain` has zero Spring dependencies (pure Java — entities, value objects, domain events)
-- `taskflow-infrastructure` depends on `taskflow-domain` and has JPA/database dependencies
-- `taskflow-api` depends on both and has Spring Web/Security dependencies
-- The application must start with `mvn spring-boot:run` from `taskflow-api`
+Done - Parent POM uses `<packaging>pom</packaging>` and declares all three as `<modules>`
+Done - Parent POM manages dependency versions via `<dependencyManagement>` — child POMs must not hardcode versions
+Done - `taskflow-domain` has zero Spring dependencies (pure Java — entities, value objects, domain events)
+Done - `taskflow-infrastructure` depends on `taskflow-domain` and has JPA/database dependencies
+Done - `taskflow-api` depends on both and has Spring Web/Security dependencies The application must start with `mvn spring-boot:run` from `taskflow-api`
 
 Checklist:
 - [ ] `mvn clean install` succeeds from root
